@@ -2,6 +2,7 @@
 
 ### 64 Bit
 [LineageOS](https://github.com/LineageOS/android_device_motorola_channel)
+
 [Deivid21](https://github.com/Devid21/android_device_motorola_channel)
 
 ## Common Errors
